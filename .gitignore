@@ -168,3 +168,7 @@ IMPLEMENT.md
 AUDIT_REPORT.md
 AGENTS.md
 VERSION_MAP.md
+.env.*
+!.env.example
+.venv/
+venv/
