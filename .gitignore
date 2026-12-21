@@ -172,3 +172,10 @@ VERSION_MAP.md
 !.env.example
 .venv/
 venv/
+
+# Local archives, state, and secrets
+.env.*.local
+*.backup.*
+*.db-wal
+*.db-shm
+*.sqlite3-journal
